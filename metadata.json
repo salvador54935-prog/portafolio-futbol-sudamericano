@@ -1,0 +1,8 @@
+{
+  "name": "Sudamérica Frente al Mundo",
+  "description": "Investigación periodística y estadística interactiva sobre la evolución histórica, competitividad internacional y fuga de talentos del fútbol sudamericano frente a Europa (1960-2026).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

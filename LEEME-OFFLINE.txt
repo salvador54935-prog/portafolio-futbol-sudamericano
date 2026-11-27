@@ -1,0 +1,35 @@
+SUDAMERICA FRENTE AL MUNDO (1960-2026) — PAQUETE PORTATIL SIN CONEXION
+=========================================================================
+
+Este archivo ZIP contiene la version completa y autonoma del proyecto,
+con tipografias locales, imagenes, estilos, scripts, datos historicos y
+codigo fuente completo. No requiere conexion a internet para funcionar.
+
+CONTENIDO PRINCIPAL:
+- dist/                     -> Aplicacion compilada lista para ejecutarse offline
+  - dist/index.html         -> Documento principal
+  - dist/assets/            -> JavaScript, CSS, tipografias (.woff2) e imagenes (.jpg)
+- src/                      -> Codigo fuente completo en React + TypeScript
+- public/                   -> Archivos estaticos (robots.txt, sitemap.xml)
+- iniciar-offline.bat       -> Lanzador rapido para Windows
+- iniciar-offline.sh        -> Lanzador rapido para macOS / Linux
+- package.json / vite.config.ts / tsconfig.json
+
+COMO EJECUTAR SIN CONEXION A INTERNET:
+
+Opcion 1 (Mas rapida — sin instalar dependencias):
+1. Descomprima este archivo ZIP en una carpeta.
+2. En Windows, haga doble clic en "iniciar-offline.bat".
+   En macOS o Linux, ejecute en terminal: bash iniciar-offline.sh
+   (Alternativa directa con Python 3: python3 -m http.server 8080 --directory dist)
+3. Abra su navegador en http://localhost:8080
+
+Nota tecnica: Los navegadores modernos bloquean scripts ES Modules al abrir
+index.html directamente mediante "file://" por seguridad CORS; por eso se incluye
+el lanzador local inmediato sobre http://localhost:8080, completamente sin internet.
+
+Opcion 2 (Modo desarrollo desde codigo fuente):
+Si dispone de Node.js y ya tiene las dependencias instaladas localmente:
+  npm install
+  npm run dev
+  (o npm run preview tras npm run build)
